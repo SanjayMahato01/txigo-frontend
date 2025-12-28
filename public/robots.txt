@@ -1,0 +1,7 @@
+User-agent: *
+Disallow: /bookOne
+Disallow: /airport-cab
+Disallow: /bookOneWayCab
+Allow: /
+
+Sitemap: https://www.txigo.com/sitemap.xml
